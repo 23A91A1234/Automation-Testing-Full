@@ -1,0 +1,3 @@
+[submodule "TestNGFramework/AutomationTesting"]
+	path = TestNGFramework/AutomationTesting
+	url = https://github.com/23A91A1234/AutomationTesting.git
