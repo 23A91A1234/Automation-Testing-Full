@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+<!--    <test thread-count="5" name="Test" >-->
+<!--        <classes>-->
+<!--            <class name="Day1.Task6.ex"/>-->
+<!--            <methods>-->
+<!--                <exclude name="srinu"/>-->
+<!--            </methods>-->
+<!--        </classes>-->
+<!--    </test> &lt;!&ndash; Test &ndash;&gt;-->
+<!--    <test thread-count="5" name="Test2" >-->
+<!--        <classes>-->
+<!--            <class  name="Day1.Task7.MethodIgnore"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+    <test thread-count="5" name="Test3" >
+        <classes>
+            <class  name="Day1.Task7.ClassIgnore"/>
+        </classes>
+    </test>
+</suite> <!-- Suite -->

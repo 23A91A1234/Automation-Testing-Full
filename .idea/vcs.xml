@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Automation" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/AutomationTesting" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Java" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/SingleTon" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/TestNGFramework" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/TestNGFramework/AutomationTesting" vcs="Git" />
+  </component>
+</project>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+    <suite name="All Test Suite">
+<!--            <test verbose="2" preserve-order="true" name="Task1">-->
+<!--                <classes>-->
+<!--                    <class name="Day1.Task1.New">-->
+<!--                    <methods>-->
+<!--                        <include name="arun"/>-->
+<!--                    </methods>-->
+<!--                    </class>-->
+<!--                </classes>-->
+<!--            </test>-->
+<!--    <test verbose="2" preserve-order="true" name="Task2">-->
+<!--        <classes>-->
+<!--            <class name="tests.Day1Task3">-->
+
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test verbose="2" preserve-order="true" name="Task3">-->
+<!--        <classes>-->
+<!--            <class name="Day1.Task4.ex2">-->
+<!--                <methods>-->
+<!--                    <include name="TestMethod"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test verbose="2" preserve-order="true" name="Task3-1">-->
+<!--        <classes>-->
+<!--            <class name="Day1.Task4.ex1"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--        <test verbose="2" preserve-order="true" name="Task3-1">&ndash;&gt;-->
+<!--            <parameter name="roll" value="23A91A1234"></parameter>-->
+<!--            <parameter name="password" value="Bhavana#123"></parameter>-->
+<!--&lt;!&ndash;            <parameter name="roll" value="23A91A1231"></parameter>&ndash;&gt;-->
+<!--            <classes>-->
+<!--                <class name="Day1.Task5.NewTest2"/>-->
+<!--            </classes>-->
+<!--        </test>-->
+    <test>
+        <classes>
+            <class name="">
+
+            </class>
+        </classes>
+    </test>
+</suite>
