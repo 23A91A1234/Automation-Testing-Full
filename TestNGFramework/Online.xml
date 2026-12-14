@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="All Test Suite">
+<!--    <test thread-count="5" name="Test1">-->
+<!--        <classes>-->
+<!--            <class name="Online.OrangeHRMTest"/>-->
+<!--            <class name="Online.FirstTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test thread-count="5" name="Test2">-->
+<!--        <classes>-->
+<!--            <class name="Online.AnnoatationDemo"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test thread-count="5" name="Test3">-->
+<!--    <classes>-->
+<!--        <class name="Online.c1"/>-->
+<!--        <class name="Online.c2"/>-->
+<!--    </classes>-->
+<!--    </test>-->
+<!--    <test thread-count="5" name="Test4">-->
+<!--        <classes>-->
+<!--            <class name="Online.Assertion"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+    <test thread-count="5" name="grouping">
+        <groups>
+            <run>
+                <include name="sanity"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="Online.loginTest"/>
+            <class name="Online.signUpTest"/>
+            <class name="Online.PaymentTests"/>
+
+        </classes>
+    </test>
+</suite>
