@@ -1,0 +1,13 @@
+===============TEST EXECUTION REPORT================
+
+Total Test Cases : 10
+Passed : 6
+Failed : 3
+Skipped: 1
+Pass Percentage : 60.0
+========== FAILED TEST CASES ========
+
+TC002 - RegistrationTest
+TC004 - CheckoutTest
+TC008 - ProfileTest
+========== END OF REPORT ========

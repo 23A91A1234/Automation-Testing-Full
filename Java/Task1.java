@@ -34,7 +34,7 @@ public class Task1 {
         }
         System.out.println(res+" "+(idx1)+" "+(idx2));
         //task2
-        int maxProfit=0;
+         int maxProfit=0;
         Stack<Integer> st=new Stack<>();
         st.push(0);
         for(int i=1;i<n;i++)

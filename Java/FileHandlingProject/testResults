@@ -1,0 +1,10 @@
+TC001,LoginTest,PASS
+TC002,RegistrationTest,FAIL
+TC003,SearchTest,PASS
+TC004,CheckoutTest,FAIL
+TC005,LogoutTest,PASS
+TC006,PaymentTest,PASS
+TC007,CartTest,SKIP
+TC008,ProfileTest,FAIL
+TC009,PasswordResetTest,PASS
+TC010,NavigationTest,PASS
