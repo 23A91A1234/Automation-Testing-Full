@@ -9,6 +9,8 @@ import utilites.ExcelUtils;
 
 public class LoginTest extends BaseTest {
 
+    private static final int MAX_LOGIN_CASES = 200;
+
     LoginPage lp;
 
     @BeforeMethod
@@ -22,7 +24,7 @@ public class LoginTest extends BaseTest {
         String filePath = System.getProperty("user.dir")
                 + "/src/test/java/tests/resources/testdata/testdata 1.xlsx";
 
-        return ExcelUtils.getExcelData(filePath, "Login");
+        return ExcelUtils.getExcelData(filePath, "Login", MAX_LOGIN_CASES);
     }
 
     @Test(dataProvider = "loginData")
